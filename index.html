@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VetCare - sistema de gerenciamento interno de clínica veterinária.">
+  <title>VetCare - Gestão de Clínica Veterinária</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="tema.js"></script>
+</head>
+<body>
+  <header>
+    <div class="topo">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Logo VetCare">
+        Vet<span>Care</span>
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" class="ativo">Início</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="admin.html">Admin</a></li>
+          <li><a href="meus-animais.html">Meus animais</a></li>
+          <li><button type="button" id="btn-tema" class="btn-tema" aria-pressed="false" aria-label="Ativar modo noturno">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+
+    
+
+    <main>
+
+      <section class="carrossel" id="carrossel" aria-label="Destaques da VetCare">
+      <h2 class="so-leitor">Destaques</h2>
+      <div class="carrossel-janela">
+        <ul class="carrossel-trilho">
+          <li class="slide">
+            <img src="img/cuidados.png" alt="Veterinária cuidando de um cachorro">
+            <div class="slide-texto">
+              <span class="slide-etiqueta">Cuidado</span>
+              <h3>Atendimento com carinho para cada paciente</h3>
+              <a href="#sobre" class="slide-link">Conheça a VetCare &rsaquo;</a>
+            </div>
+          </li>
+          <li class="slide">
+            <img src="img/ficha_animal.png" alt="Veterinária com uma ficha">
+            <div class="slide-texto">
+              <span class="slide-etiqueta">Pacientes</span>
+              <h3>Ficha completa de cada animal atendido</h3>
+              <a href="#modulos" class="slide-link">Ver áreas do sistema &rsaquo;</a>
+            </div>
+          </li>
+          <li class="slide">
+            <img src="img/vacina.png" alt="Veterinária aplicando vacina">
+            <div class="slide-texto">
+              <span class="slide-etiqueta">Agendamentos</span>
+              <h3>Consultas, vacinas e retornos sempre organizados</h3>
+              <a href="cadastro.html" class="slide-link">Criar conta &rsaquo;</a>
+            </div>
+          </li>
+          <li class="slide">
+            <img src="img/exame.png" alt="Veterinária com um raio-x">
+            <div class="slide-texto">
+              <span class="slide-etiqueta">Prontuários</span>
+              <h3>Exames, diagnósticos e tratamentos em um só lugar</h3>
+              <a href="login.html" class="slide-link">Entrar no sistema &rsaquo;</a>
+            </div>
+          </li>
+          <li class="slide">
+            <img src="img/hequipe.jpg" alt="Equipe de veterinários">
+            <div class="slide-texto">
+              <span class="slide-etiqueta">Plantão 24h</span>
+              <h3>Equipe pronta para urgências a qualquer hora</h3>
+              <a href="admin.html" class="slide-link">Área administrativa &rsaquo;</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <button type="button" class="carrossel-seta anterior" aria-label="Slide anterior">&lsaquo;</button>
+      <button type="button" class="carrossel-seta proximo" aria-label="Próximo slide">&rsaquo;</button>
+      <div class="carrossel-pontos"></div>
+    </section>
+
+    <section class="hero">
+      <div class="hero-conteudo">
+        <div>
+          <span class="etiqueta">Gestão interna para clínicas veterinárias</span>
+          <h1>Cuidar de quem <span>cuida</span> dos nossos pets</h1>
+          <p>Organize usuários, pacientes animais, tutores e registros da clínica em um único ambiente, simples de navegar e fácil de usar no dia a dia.</p>
+          <div class="grupo-botoes">
+            <a href="cadastro.html" class="botao botao-laranja">Criar conta</a>
+            <a href="login.html" class="botao botao-contorno">Entrar</a>
+          </div>
+        </div>
+        <img src="hero.svg" alt="Ilustração de clínica veterinária com cruz médica e patinhas">
+      </div>
+    </section>
+
+    <section class="numeros" aria-label="Números da clínica">
+      <div class="container">
+        <div><strong>+1.200</strong><span>Pacientes atendidos</span></div>
+        <div><strong>+800</strong><span>Tutores cadastrados</span></div>
+        <div><strong>12</strong><span>Profissionais</span></div>
+        <div><strong>24h</strong><span>Plantão de urgência</span></div>
+      </div>
+    </section>
+
+    <section id="modulos">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>Áreas do sistema</h2>
+          <p>Tudo o que a clínica precisa para se manter organizada.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Usuários</h3>
+            <p>Cadastro e controle dos usuários com acesso ao sistema, com gerenciamento na área administrativa.</p>
+          </article>
+          <article class="card">
+            <h3>Pacientes</h3>
+            <p>Ficha de cada animal atendido, com espécie, raça, idade e histórico de atendimentos.</p>
+          </article>
+          <article class="card">
+            <h3>Tutores</h3>
+            <p>Dados de contato dos responsáveis e vínculo com os seus animais.</p>
+          </article>
+          <article class="card">
+            <h3>Agendamentos</h3>
+            <p>Consultas, vacinas e retornos organizados por data e horário.</p>
+          </article>
+          <article class="card">
+            <h3>Prontuários</h3>
+            <p>Registro de exames, diagnósticos e tratamentos de forma centralizada.</p>
+          </article>
+          <article class="card">
+            <h3>Estoque</h3>
+            <p>Controle de medicamentos, vacinas e materiais utilizados na clínica.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container">
+        <div>
+          <h2>Sobre a VetCare</h2>
+          <p>A VetCare é um sistema de gerenciamento interno para clínicas veterinárias. Ele reúne em um só lugar o cadastro de usuários, pacientes animais e tutores, para que a equipe gaste menos tempo com papelada e mais tempo cuidando dos animais.</p>
+          <ul>
+            <li>Cadastro de usuários, pacientes e tutores em um só lugar</li>
+            <li>Navegação simples entre as áreas do sistema</li>
+            <li>Área administrativa para gerenciar o acesso dos usuários</li>
+            <li>Visual limpo e fácil de usar no dia a dia</li>
+          </ul>
+        </div>
+        <div class="destaque-sobre">
+          <h3>Atendimento com carinho</h3>
+          <p>Tecnologia a serviço do bem-estar animal.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="rodape-grade">
+      <div>
+        <h3>🐾 VetCare</h3>
+        <p>Sistema de gerenciamento interno de clínica veterinária.</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="admin.html">Admin</a></li>
+          <li><a href="meus-animais.html">Meus animais</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Equipe - Grupo 15</h3>
+        <ul>
+          <li><a href="https://marcelosilva2003.github.io/curriculo/">Marcelo Augusto Tavares da Silva</a></li>
+          <li><a href="https://mateusschommer.github.io/web-frontEnd/">Mateus Schommer</a></li>
+          <li><a href="https://hallnny.github.io/Curriculo_Rauni_Misael/">Rauni Misael da Silva</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 VetCare | Programação Web Front-End</p>
+  </footer>
+  <script src="carrossel.js"></script>
+</body>
+</html>

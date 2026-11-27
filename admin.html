@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - VetCare</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="tema.js"></script>
+</head>
+<body>
+  <header>
+    <div class="topo">
+      <a href="index.html" class="logo">
+        <img src="logo.svg" alt="Logo VetCare">
+        Vet<span>Care</span>
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="admin.html" class="ativo">Admin</a></li>
+          <li><a href="meus-animais.html">Meus animais</a></li>
+          <li><button type="button" id="btn-tema" class="btn-tema" aria-pressed="false" aria-label="Ativar modo noturno">🌙</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="admin-topo">
+        <h1>Painel administrativo</h1>
+        <p>Gerencie os usuários e os pacientes animais da clínica.</p>
+      </div>
+
+      <section class="resumo" aria-label="Resumo">
+        <div class="card">
+          <div><strong id="total-usuarios">0</strong><span>Usuários cadastrados</span></div>
+        </div>
+        <div class="card">
+          <div><strong id="total-hoje">0</strong><span>Cadastrados hoje</span></div>
+        </div>
+        <div class="card">
+          <div><strong id="total-semana">0</strong><span>Novos esta semana</span></div>
+        </div>
+      </section>
+
+      <section class="painel">
+        <h2>Novo usuário</h2>
+        <form id="form-usuario">
+          <div class="linha-campos">
+            <div class="campo">
+              <label for="nome-usuario">Nome de usuário</label>
+              <input type="text" id="nome-usuario" name="nome-usuario" placeholder="Ex.: dra.ana" required>
+            </div>
+            <div class="campo">
+              <label for="email-usuario">E-mail</label>
+              <input type="email" id="email-usuario" name="email-usuario" placeholder="Ex.: ana@vetcare.com" required>
+            </div>
+          </div>
+          <div class="acoes-form">
+            <button type="submit" id="btn-cadastrar" class="btn-incluir">Cadastrar</button>
+            <button type="reset" id="btn-limpar" class="btn-limpar">Limpar campos</button>
+          </div>
+        </form>
+        <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="painel painel-azul">
+        <h2>Usuários cadastrados</h2>
+
+        <div class="barra-ferramentas">
+          <div class="grupo-pesquisa">
+            <input type="search" id="pesquisa" name="pesquisa" placeholder="Pesquisar usuário" aria-label="Pesquisar usuário">
+            <button type="button" id="btn-pesquisar" class="btn-pesquisar">Pesquisar</button>
+          </div>
+          <button type="button" id="btn-excluir-todos" class="btn-perigo">Excluir todos</button>
+        </div>
+
+        <ul id="lista-usuarios" class="lista-usuarios" aria-live="polite">
+          <li class="lista-vazia"> Nenhum usuário cadastrado ainda. Preencha o formulário acima para cadastrar o primeiro.</li>
+        </ul>
+      </section>
+
+      <section class="painel">
+        <h2>Cadastro de animal</h2>
+        <form id="form-animal">
+        <div class="campo">
+          <label for="tutor-animal">Tutor (dono do animal)</label>
+          <select id="tutor-animal" name="tutor-animal" required>
+            <option value="">Selecione o tutor cadastrado...</option>
+          </select>
+        </div>
+
+        <div class="linha-campos">
+          <div class="campo">
+            <label for="nome-animal">Nome do animal</label>
+            <input type="text" id="nome-animal" name="nome-animal" placeholder="Ex: Thor" required>
+          </div>
+          <div class="campo">
+            <label for="tipo-animal">Tipo de animal</label>
+            <select id="tipo-animal" name="tipo-animal" required>
+              <option value="">Selecione...</option>
+              <option value="Doméstico">Doméstico</option>
+              <option value="Silvestre">Silvestre</option>
+              <option value="Exótico">Exótico</option>
+            </select>
+          </div>
+        </div>
+
+          <div class="linha-campos">
+            <div class="campo">
+              <label for="especie-animal">Espécie</label>
+              <input type="text" id="especie-animal" name="especie-animal" placeholder="Ex.: Canina, Felina, Ave" required>
+            </div>
+            <div class="campo">
+              <label for="raca-animal">Raça</label>
+              <input type="text" id="raca-animal" name="raca-animal" placeholder="Ex.: Labrador, SRD, Siamês" required>
+            </div>
+          </div>
+
+          <div class="linha-campos">
+            <div class="campo">
+              <label for="porte-animal">Porte</label>
+              <select id="porte-animal" name="porte-animal" required>
+                <option value="">Selecione...</option>
+                <option value="Pequeno">Pequeno</option>
+                <option value="Médio">Médio</option>
+                <option value="Grande">Grande</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="idade-animal">Idade</label>
+              <input type="text" id="idade-animal" name="idade-animal" placeholder="Ex.: 3 anos / 6 meses" required>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="problema-animal">Descrição do problema sofrido pelo animal</label>
+            <textarea id="problema-animal" name="problema-animal" rows="3" placeholder="Descreva os sintomas ou motivo do atendimento..." required></textarea>
+          </div>
+
+          <div class="acoes-form">
+            <button type="submit" id="btn-cadastrar-animal" class="btn-incluir">Cadastrar animal</button>
+            <button type="reset" id="btn-limpar-animal" class="btn-limpar">Limpar campos</button>
+          </div>
+        </form>
+        <p id="mensagem-animal" class="mensagem" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="painel painel-azul">
+        <h2>Animais cadastrados</h2>
+
+        <div class="barra-ferramentas">
+          <div class="grupo-pesquisa">
+            <input type="search" id="pesquisa-animal" name="pesquisa-animal" placeholder="Pesquisar por animal ou tutor" aria-label="Pesquisar animal">
+            <button type="button" id="btn-pesquisar-animal" class="btn-pesquisar">Pesquisar</button>
+          </div>
+          <button type="button" id="btn-excluir-todos-animais" class="btn-perigo">Excluir todos</button>
+        </div>
+
+        <ul id="lista-animais" class="lista-usuarios" aria-live="polite">
+          <li class="lista-vazia"> Nenhum animal cadastrado ainda. Preencha o formulário acima para cadastrar o primeiro.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p class="copyright">&copy; 2026 VetCare - Grupo 15 | Programação Web Front-End</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

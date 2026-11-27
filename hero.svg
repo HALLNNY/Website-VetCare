@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Ilustração de uma clínica veterinária com patinhas e um coração">
+  <circle cx="200" cy="200" r="180" fill="#e3f4ef"/>
+  <circle cx="200" cy="200" r="130" fill="#ffffff"/>
+  <!-- cruz médica -->
+  <rect x="172" y="110" width="56" height="150" rx="14" fill="#1f7a6a"/>
+  <rect x="125" y="157" width="150" height="56" rx="14" fill="#1f7a6a"/>
+  <!-- coração -->
+  <path d="M200 232 C 170 208, 170 184, 188 184 C 196 184, 200 190, 200 190 C 200 190, 204 184, 212 184 C 230 184, 230 208, 200 232 Z" fill="#ffffff"/>
+  <!-- patinhas decorativas -->
+  <g fill="#f28c38">
+    <ellipse cx="80" cy="95" rx="12" ry="10"/>
+    <ellipse cx="62" cy="80" rx="5" ry="6.5"/>
+    <ellipse cx="80" cy="72" rx="5" ry="6.5"/>
+    <ellipse cx="98" cy="80" rx="5" ry="6.5"/>
+  </g>
+  <g fill="#1f7a6a" opacity="0.8">
+    <ellipse cx="330" cy="315" rx="14" ry="11"/>
+    <ellipse cx="309" cy="298" rx="6" ry="7.5"/>
+    <ellipse cx="330" cy="289" rx="6" ry="7.5"/>
+    <ellipse cx="351" cy="298" rx="6" ry="7.5"/>
+  </g>
+  <g fill="#f28c38" opacity="0.7">
+    <ellipse cx="320" cy="90" rx="9" ry="7"/>
+    <ellipse cx="307" cy="79" rx="3.5" ry="4.5"/>
+    <ellipse cx="320" cy="73" rx="3.5" ry="4.5"/>
+    <ellipse cx="333" cy="79" rx="3.5" ry="4.5"/>
+  </g>
+</svg>
